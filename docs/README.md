@@ -30,6 +30,7 @@ NucleicBERT is a transformer-based language model pre-trained on RNA sequences f
 - **Fitness Prediction**: Predict RNA fitness landscapes
 - **Attention Analysis**: Analyze learned attention patterns
 - **Saliency Analysis**: Generate saliency maps for model interpretability
+- **Coevolution Analysis**: Pairwise coupling scores from the language model, compared with MSA coevolution baselines (MI, DCA) and known Rfam contacts
 
 ## Installation
 
@@ -84,9 +85,13 @@ NucleicBERT/
 │   ├── analysis/         # Analysis tools
 │   │   ├── attention/    # Attention analysis
 │   │   └── properties/   # Attention properties
+│   ├── coevolution/      # Coevolution analysis (see its README)
 │   ├── tokenizers/       # Tokenization utilities
 │   └── utils/            # Utility functions
 ├── configs/              # Configuration files
+├── data/manifests/       # Rfam family sets for the coevolution analysis
+├── scripts/              # Coevolution pipeline, aggregation and SLURM templates
+├── tests/                # Tests for the coevolution analysis
 ├── docs/                 # Documentation
 ├── setup.py              # Package setup
 └── requirements.txt      # Dependencies
@@ -148,6 +153,18 @@ Analyze attention patterns learned by the model:
 ```bash
 python nucleicbert/analysis/run_attention_analysis.py --model_path <path_to_model>
 ```
+
+### Coevolution Analysis
+
+Compare coupling scores extracted from the pretrained model with MSA-based coevolution baselines and known contacts across Rfam families:
+
+```bash
+python scripts/run_pipeline.py --tier medium --download-only --msa-dir runs/msas/medium
+python scripts/run_pipeline.py --tier medium --skip-download --msa-dir runs/msas/medium \
+    --output-dir runs/pretrained-medium --checkpoint <path_to_pretrained_model> --device cuda
+```
+
+See [nucleicbert/coevolution/README.md](../nucleicbert/coevolution/README.md) for methods, outputs, HPC templates and how to reproduce the cross-family figures.
 
 ## Model Architecture
 

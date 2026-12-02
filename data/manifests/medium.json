@@ -1,0 +1,86 @@
+[
+  {
+    "accession": "RF00001",
+    "description": "5S rRNA",
+    "msa_type": "seed",
+    "citation": "Morcos et al. 2011",
+    "expected_n_seqs": 700,
+    "filters": {
+      "min_seqs": 50,
+      "max_gap_frac": 0.5,
+      "max_sequences": 200
+    }
+  },
+  {
+    "accession": "RF00059",
+    "description": "TPP riboswitch",
+    "msa_type": "seed",
+    "citation": "Cuturello et al. 2020; Zerihun et al. 2021 (CoCoNet)",
+    "expected_n_seqs": 200,
+    "filters": {
+      "min_seqs": 50,
+      "max_gap_frac": 0.5,
+      "max_sequences": 200
+    }
+  },
+  {
+    "accession": "RF00162",
+    "description": "SAM-I riboswitch",
+    "msa_type": "seed",
+    "citation": "Zerihun et al. 2021 (CoCoNet)",
+    "expected_n_seqs": 430,
+    "filters": {
+      "min_seqs": 50,
+      "max_gap_frac": 0.5,
+      "max_sequences": 200
+    }
+  },
+  {
+    "accession": "RF00167",
+    "description": "Purine riboswitch",
+    "msa_type": "seed",
+    "citation": "Zerihun et al. 2021 (CoCoNet)",
+    "expected_n_seqs": 130,
+    "filters": {
+      "min_seqs": 50,
+      "max_gap_frac": 0.5,
+      "max_sequences": 200
+    }
+  },
+  {
+    "accession": "RF00050",
+    "description": "FMN riboswitch",
+    "msa_type": "seed",
+    "citation": "Zerihun et al. 2021 (CoCoNet)",
+    "expected_n_seqs": 150,
+    "filters": {
+      "min_seqs": 50,
+      "max_gap_frac": 0.5,
+      "max_sequences": 200
+    }
+  },
+  {
+    "accession": "RF00168",
+    "description": "Lysine riboswitch",
+    "msa_type": "seed",
+    "citation": "Zerihun et al. 2021 (CoCoNet)",
+    "expected_n_seqs": 60,
+    "filters": {
+      "min_seqs": 40,
+      "max_gap_frac": 0.5,
+      "max_sequences": 200
+    }
+  },
+  {
+    "accession": "RF00379",
+    "description": "c-di-AMP riboswitch (ydaO/yuaA)",
+    "msa_type": "seed",
+    "citation": "Zerihun et al. 2021 (CoCoNet)",
+    "expected_n_seqs": 60,
+    "filters": {
+      "min_seqs": 50,
+      "max_gap_frac": 0.5,
+      "max_sequences": 200
+    }
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "accession": "RF00010",
+    "description": "RNase P (bacterial type A)",
+    "msa_type": "seed",
+    "citation": "Zerihun et al. 2021 (CoCoNet)",
+    "expected_n_seqs": 450,
+    "filters": {
+      "min_seqs": 50,
+      "max_gap_frac": 0.5,
+      "max_sequences": 100
+    }
+  },
+  {
+    "accession": "RF00011",
+    "description": "RNase P (bacterial type B)",
+    "msa_type": "seed",
+    "citation": "Zerihun et al. 2021 (CoCoNet)",
+    "expected_n_seqs": 110,
+    "filters": {
+      "min_seqs": 50,
+      "max_gap_frac": 0.5,
+      "max_sequences": 100
+    }
+  },
+  {
+    "accession": "RF00017",
+    "description": "Signal recognition particle RNA (eukaryotic)",
+    "msa_type": "seed",
+    "citation": "Zerihun et al. 2021 (CoCoNet)",
+    "expected_n_seqs": 90,
+    "filters": {
+      "min_seqs": 50,
+      "max_gap_frac": 0.5,
+      "max_sequences": 100
+    }
+  },
+  {
+    "accession": "RF00023",
+    "description": "tmRNA",
+    "msa_type": "seed",
+    "citation": "Zerihun et al. 2021 (CoCoNet)",
+    "expected_n_seqs": 480,
+    "filters": {
+      "min_seqs": 50,
+      "max_gap_frac": 0.5,
+      "max_sequences": 100
+    }
+  },
+  {
+    "accession": "RF00174",
+    "description": "Cobalamin riboswitch",
+    "msa_type": "seed",
+    "citation": "Zerihun et al. 2021 (CoCoNet)",
+    "expected_n_seqs": 430,
+    "filters": {
+      "min_seqs": 50,
+      "max_gap_frac": 0.5,
+      "max_sequences": 200
+    }
+  },
+  {
+    "accession": "RF00029",
+    "description": "Group II intron",
+    "msa_type": "seed",
+    "citation": "Zerihun et al. 2021 (CoCoNet)",
+    "expected_n_seqs": 90,
+    "filters": {
+      "min_seqs": 50,
+      "max_gap_frac": 0.5,
+      "max_sequences": 200
+    }
+  }
+]

@@ -1,0 +1,86 @@
+[
+  {
+    "accession": "RF00008",
+    "description": "Hammerhead ribozyme (type III)",
+    "msa_type": "seed",
+    "citation": "Pley et al. 1994 (PDB 2GOZ); Martick & Scott 2006 (PDB 2QUS)",
+    "expected_n_seqs": 100,
+    "filters": {
+      "min_seqs": 4,
+      "max_gap_frac": 0.5,
+      "max_sequences": 30
+    }
+  },
+  {
+    "accession": "RF00094",
+    "description": "HDV ribozyme (genomic)",
+    "msa_type": "seed",
+    "citation": "Ferre-D'Amare et al. 1998 (PDB 1CX0); Ke et al. 2004 (PDB 1VC7)",
+    "expected_n_seqs": 15,
+    "filters": {
+      "min_seqs": 4,
+      "max_gap_frac": 0.5,
+      "max_sequences": 30
+    }
+  },
+  {
+    "accession": "RF01734",
+    "description": "Fluoride (crcB) riboswitch",
+    "msa_type": "seed",
+    "citation": "Ren et al. 2012 (PDB 4ENC)",
+    "expected_n_seqs": 45,
+    "filters": {
+      "min_seqs": 4,
+      "max_gap_frac": 0.5,
+      "max_sequences": 30
+    }
+  },
+  {
+    "accession": "RF01510",
+    "description": "preQ1-I riboswitch",
+    "msa_type": "seed",
+    "citation": "Klein et al. 2009 (PDB 3FU4); Kang et al. 2009 (PDB 2L1V)",
+    "expected_n_seqs": 30,
+    "filters": {
+      "min_seqs": 4,
+      "max_gap_frac": 0.5,
+      "max_sequences": 30
+    }
+  },
+  {
+    "accession": "RF01054",
+    "description": "preQ1-II riboswitch",
+    "msa_type": "seed",
+    "citation": "Liberman et al. 2013 (PDB 4JF2)",
+    "expected_n_seqs": 20,
+    "filters": {
+      "min_seqs": 4,
+      "max_gap_frac": 0.5,
+      "max_sequences": 30
+    }
+  },
+  {
+    "accession": "RF00504",
+    "description": "Glycine riboswitch",
+    "msa_type": "seed",
+    "citation": "Huang et al. 2010 (PDB 3OWI)",
+    "expected_n_seqs": 40,
+    "filters": {
+      "min_seqs": 4,
+      "max_gap_frac": 0.5,
+      "max_sequences": 30
+    }
+  },
+  {
+    "accession": "RF01051",
+    "description": "Cyclic di-GMP-II riboswitch",
+    "msa_type": "seed",
+    "citation": "Smith et al. 2011 (PDB 3IRW)",
+    "expected_n_seqs": 25,
+    "filters": {
+      "min_seqs": 4,
+      "max_gap_frac": 0.5,
+      "max_sequences": 30
+    }
+  }
+]

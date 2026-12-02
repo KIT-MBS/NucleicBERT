@@ -1,0 +1,14 @@
+[
+  {
+    "accession": "RF00005",
+    "description": "tRNA",
+    "msa_type": "seed",
+    "citation": "Morcos et al. 2011",
+    "expected_n_seqs": 200,
+    "filters": {
+      "min_seqs": 50,
+      "max_gap_frac": 0.5,
+      "max_sequences": 200
+    }
+  }
+]
