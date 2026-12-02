@@ -30,4 +30,8 @@ setup(
     ],
     python_requires='>=3.6',
     install_requires=requirements,  # Automatically load dependencies from requirements.txt
+    extras_require={
+        'mpi': ['mpi4py>=3.1'],  # multi-node coevolution runs (scripts/*_mpi.sbatch)
+        'test': ['pytest'],
+    },
 )

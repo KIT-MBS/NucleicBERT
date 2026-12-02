@@ -1,0 +1,26 @@
+[
+  {
+    "accession": "RF00005",
+    "description": "tRNA (test fixture, multi-family)",
+    "msa_type": "seed",
+    "citation": "Test fixture for MPI family dispatch",
+    "expected_n_seqs": 200,
+    "filters": {
+      "min_seqs": 10,
+      "max_gap_frac": 0.5,
+      "max_sequences": 100
+    }
+  },
+  {
+    "accession": "RF00008",
+    "description": "Hammerhead ribozyme (type III) (test fixture)",
+    "msa_type": "seed",
+    "citation": "Test fixture for MPI family dispatch",
+    "expected_n_seqs": 100,
+    "filters": {
+      "min_seqs": 10,
+      "max_gap_frac": 0.5,
+      "max_sequences": 100
+    }
+  }
+]

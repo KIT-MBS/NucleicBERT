@@ -3,3 +3,9 @@
 /nucleicbert/.ipynb_checkpoints/
 /.ipynb_checkpoints/
 weights/
+__pycache__/
+.pytest_cache/
+# coevolution pipeline outputs
+runs/
+logs/
+data/msas/
