@@ -105,5 +105,8 @@ class RNASecStr2DDataset(Dataset):
             padding = padded_size - pair_matrix.shape[0]
             pair_matrix = F.pad(pair_matrix, (0, padding, 0, padding), value=0)
         
-        return input_ids, pair_matrix, sequence[:self.max_length-2], structure
+        attention_mask = torch.zeros(self.max_length, dtype=torch.long)
+        attention_mask[:actual_length] = 1
+
+        return input_ids, pair_matrix, attention_mask, sequence[:self.max_length-2], structure
 

@@ -166,7 +166,7 @@ class BERTWithSecStr2D(nn.Module):
             dropout=dropout
         )
     
-    def forward(self, input_ids):
+    def forward(self, input_ids, attention_mask=None):
         pretrained_output = self.bert(input_ids, output_attentions=True)
         input_list = pretrained_output[2] # list of [B, 1, L, Hidden_Dim]
         embeddings = torch.cat(input_list, dim=1) # [B, Hidden_Layers+1, L, Hidden_Dim]
@@ -260,9 +260,9 @@ class SecondaryStructure2DPredictor(pl.LightningModule):
         return self.model(input_ids, attention_mask)
     
     def training_step(self, batch, batch_idx):
-        input_ids, target_matrix, _, _, _ = batch
+        input_ids, target_matrix, attention_mask, _, _ = batch
         
-        logits = self(input_ids)
+        logits = self(input_ids, attention_mask)
         
         batch_size, seq_len = logits.shape[:2]
         
@@ -270,11 +270,11 @@ class SecondaryStructure2DPredictor(pl.LightningModule):
         upper_tri_mask = torch.triu(torch.ones(seq_len, seq_len, device=logits.device), diagonal=1).bool()
         
 
-        # valid_mask = attention_mask[:, 1:-1]  # Remove [CLS] and [SEP]
-        # valid_positions = valid_mask.unsqueeze(-1) * valid_mask.unsqueeze(-2)  # [B, L, L]
+        valid_mask = attention_mask[:, 1:-1]  # Remove [CLS] and [SEP]
+        valid_positions = valid_mask.unsqueeze(-1) * valid_mask.unsqueeze(-2)  # [B, L, L]
         
 
-        final_mask = upper_tri_mask.unsqueeze(0) #& valid_positions.bool()
+        final_mask = upper_tri_mask.unsqueeze(0) & valid_positions.bool()
         
 
         loss = self.loss_fn(

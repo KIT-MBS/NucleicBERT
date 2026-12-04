@@ -9,3 +9,4 @@ __pycache__/
 runs/
 logs/
 data/msas/
+old_weights/

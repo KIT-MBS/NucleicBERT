@@ -269,9 +269,9 @@ class TransformerBlock(nn.Module):
     
     def attention_forward(self, x: torch.Tensor, attention_mask: torch.Tensor, need_weights = None) -> typing.Tuple[torch.Tensor, torch.Tensor]:
         attn_output, attn_output_weights = self.attention(
-                                                    x + attention_mask,
-                                                    x + attention_mask,
-                                                    x + attention_mask,
+                                                    x * attention_mask,
+                                                    x * attention_mask,
+                                                    x * attention_mask,
                                                     need_weights = need_weights,
                                                     average_attn_weights = False
                                                 )
